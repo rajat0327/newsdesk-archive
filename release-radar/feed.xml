@@ -1,132 +1,132 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
   <title>Newsdesk — Release Radar</title>
-  <link>https://news.maahol.com/release-radar/</link>
+  <link>https://rajat0327.github.io/newsdesk-archive/release-radar/</link>
   <description>What Shipped This Week</description>
-  <lastBuildDate>Sun, 29 Nov 2026 02:39:40 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:36:54 +0000</lastBuildDate>
     <item>
       <title>Release Radar — 26 November 2026</title>
-      <link>https://news.maahol.com/release-radar/2026-11-26.html</link>
-      <guid isPermaLink="true">https://news.maahol.com/release-radar/2026-11-26.html</guid>
+      <link>https://rajat0327.github.io/newsdesk-archive/release-radar/2026-11-26.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/release-radar/2026-11-26.html</guid>
       <pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
       <description>41 releases across 31 tracked projects, including 3 with security fixes.</description>
     </item>
     <item>
       <title>Release Radar — 19 November 2026</title>
-      <link>https://news.maahol.com/release-radar/2026-11-19.html</link>
-      <guid isPermaLink="true">https://news.maahol.com/release-radar/2026-11-19.html</guid>
+      <link>https://rajat0327.github.io/newsdesk-archive/release-radar/2026-11-19.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/release-radar/2026-11-19.html</guid>
       <pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
       <description>42 releases across 31 tracked projects — 1 major version bump: Node.js 27.0.0-alpha.0.1.1.</description>
     </item>
     <item>
       <title>Release Radar — 12 November 2026</title>
-      <link>https://news.maahol.com/release-radar/2026-11-12.html</link>
-      <guid isPermaLink="true">https://news.maahol.com/release-radar/2026-11-12.html</guid>
+      <link>https://rajat0327.github.io/newsdesk-archive/release-radar/2026-11-12.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/release-radar/2026-11-12.html</guid>
       <pubDate>Thu, 12 Nov 2026 08:00:00 +0000</pubDate>
       <description>22 releases across 31 tracked projects, including 4 with security fixes.</description>
     </item>
     <item>
       <title>Release Radar — 05 November 2026</title>
-      <link>https://news.maahol.com/release-radar/2026-11-05.html</link>
-      <guid isPermaLink="true">https://news.maahol.com/release-radar/2026-11-05.html</guid>
+      <link>https://rajat0327.github.io/newsdesk-archive/release-radar/2026-11-05.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/release-radar/2026-11-05.html</guid>
       <pubDate>Thu, 05 Nov 2026 08:00:00 +0000</pubDate>
       <description>18 releases across 31 tracked projects, including 2 with security fixes.</description>
     </item>
     <item>
       <title>Release Radar — 29 October 2026</title>
-      <link>https://news.maahol.com/release-radar/2026-10-29.html</link>
-      <guid isPermaLink="true">https://news.maahol.com/release-radar/2026-10-29.html</guid>
+      <link>https://rajat0327.github.io/newsdesk-archive/release-radar/2026-10-29.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/release-radar/2026-10-29.html</guid>
       <pubDate>Thu, 29 Oct 2026 08:00:00 +0000</pubDate>
       <description>53 releases across 31 tracked projects, including 6 with security fixes.</description>
     </item>
     <item>
       <title>Release Radar — 22 October 2026</title>
-      <link>https://news.maahol.com/release-radar/2026-10-22.html</link>
-      <guid isPermaLink="true">https://news.maahol.com/release-radar/2026-10-22.html</guid>
+      <link>https://rajat0327.github.io/newsdesk-archive/release-radar/2026-10-22.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/release-radar/2026-10-22.html</guid>
       <pubDate>Thu, 22 Oct 2026 08:00:00 +0000</pubDate>
       <description>49 releases across 31 tracked projects — 1 major version bump: DuckDB 2.0.0.</description>
     </item>
     <item>
       <title>Release Radar — 15 October 2026</title>
-      <link>https://news.maahol.com/release-radar/2026-10-15.html</link>
-      <guid isPermaLink="true">https://news.maahol.com/release-radar/2026-10-15.html</guid>
+      <link>https://rajat0327.github.io/newsdesk-archive/release-radar/2026-10-15.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/release-radar/2026-10-15.html</guid>
       <pubDate>Thu, 15 Oct 2026 08:00:00 +0000</pubDate>
       <description>46 releases across 31 tracked projects, including 9 with security fixes.</description>
     </item>
     <item>
       <title>Release Radar — 08 October 2026</title>
-      <link>https://news.maahol.com/release-radar/2026-10-08.html</link>
-      <guid isPermaLink="true">https://news.maahol.com/release-radar/2026-10-08.html</guid>
+      <link>https://rajat0327.github.io/newsdesk-archive/release-radar/2026-10-08.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/release-radar/2026-10-08.html</guid>
       <pubDate>Thu, 08 Oct 2026 08:00:00 +0000</pubDate>
       <description>49 releases across 31 tracked projects, including 3 with security fixes.</description>
     </item>
     <item>
       <title>Release Radar — 01 October 2026</title>
-      <link>https://news.maahol.com/release-radar/2026-10-01.html</link>
-      <guid isPermaLink="true">https://news.maahol.com/release-radar/2026-10-01.html</guid>
+      <link>https://rajat0327.github.io/newsdesk-archive/release-radar/2026-10-01.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/release-radar/2026-10-01.html</guid>
       <pubDate>Thu, 01 Oct 2026 08:00:00 +0000</pubDate>
       <description>34 releases across 31 tracked projects, including 6 with security fixes.</description>
     </item>
     <item>
       <title>Release Radar — 24 September 2026</title>
-      <link>https://news.maahol.com/release-radar/2026-09-24.html</link>
-      <guid isPermaLink="true">https://news.maahol.com/release-radar/2026-09-24.html</guid>
+      <link>https://rajat0327.github.io/newsdesk-archive/release-radar/2026-09-24.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/release-radar/2026-09-24.html</guid>
       <pubDate>Thu, 24 Sep 2026 08:00:00 +0000</pubDate>
       <description>30 releases across 31 tracked projects — all minor and patch, a quiet week for upgrades.</description>
     </item>
     <item>
       <title>Release Radar — 17 September 2026</title>
-      <link>https://news.maahol.com/release-radar/2026-09-17.html</link>
-      <guid isPermaLink="true">https://news.maahol.com/release-radar/2026-09-17.html</guid>
+      <link>https://rajat0327.github.io/newsdesk-archive/release-radar/2026-09-17.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/release-radar/2026-09-17.html</guid>
       <pubDate>Thu, 17 Sep 2026 08:00:00 +0000</pubDate>
       <description>30 releases across 31 tracked projects, including 2 with security fixes.</description>
     </item>
     <item>
       <title>Release Radar — 10 September 2026</title>
-      <link>https://news.maahol.com/release-radar/2026-09-10.html</link>
-      <guid isPermaLink="true">https://news.maahol.com/release-radar/2026-09-10.html</guid>
+      <link>https://rajat0327.github.io/newsdesk-archive/release-radar/2026-09-10.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/release-radar/2026-09-10.html</guid>
       <pubDate>Thu, 10 Sep 2026 08:00:00 +0000</pubDate>
       <description>24 releases across 31 tracked projects, including 2 with security fixes.</description>
     </item>
     <item>
       <title>Release Radar — 03 September 2026</title>
-      <link>https://news.maahol.com/release-radar/2026-09-03.html</link>
-      <guid isPermaLink="true">https://news.maahol.com/release-radar/2026-09-03.html</guid>
+      <link>https://rajat0327.github.io/newsdesk-archive/release-radar/2026-09-03.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/release-radar/2026-09-03.html</guid>
       <pubDate>Thu, 03 Sep 2026 08:00:00 +0000</pubDate>
       <description>27 releases across 31 tracked projects, including 2 with security fixes.</description>
     </item>
     <item>
       <title>Release Radar — 27 August 2026</title>
-      <link>https://news.maahol.com/release-radar/2026-08-27.html</link>
-      <guid isPermaLink="true">https://news.maahol.com/release-radar/2026-08-27.html</guid>
+      <link>https://rajat0327.github.io/newsdesk-archive/release-radar/2026-08-27.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/release-radar/2026-08-27.html</guid>
       <pubDate>Thu, 27 Aug 2026 08:00:00 +0000</pubDate>
       <description>23 releases across 31 tracked projects, including 3 with security fixes.</description>
     </item>
     <item>
       <title>Release Radar — 20 August 2026</title>
-      <link>https://news.maahol.com/release-radar/2026-08-20.html</link>
-      <guid isPermaLink="true">https://news.maahol.com/release-radar/2026-08-20.html</guid>
+      <link>https://rajat0327.github.io/newsdesk-archive/release-radar/2026-08-20.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/release-radar/2026-08-20.html</guid>
       <pubDate>Thu, 20 Aug 2026 08:00:00 +0000</pubDate>
       <description>35 releases across 31 tracked projects, including 5 with security fixes.</description>
     </item>
     <item>
       <title>Release Radar — 13 August 2026</title>
-      <link>https://news.maahol.com/release-radar/2026-08-13.html</link>
-      <guid isPermaLink="true">https://news.maahol.com/release-radar/2026-08-13.html</guid>
+      <link>https://rajat0327.github.io/newsdesk-archive/release-radar/2026-08-13.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/release-radar/2026-08-13.html</guid>
       <pubDate>Thu, 13 Aug 2026 08:00:00 +0000</pubDate>
       <description>16 releases across 31 tracked projects, including 2 with security fixes.</description>
     </item>
     <item>
       <title>Release Radar — 30 July 2026</title>
-      <link>https://news.maahol.com/release-radar/2026-07-30.html</link>
-      <guid isPermaLink="true">https://news.maahol.com/release-radar/2026-07-30.html</guid>
+      <link>https://rajat0327.github.io/newsdesk-archive/release-radar/2026-07-30.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/release-radar/2026-07-30.html</guid>
       <pubDate>Thu, 30 Jul 2026 08:00:00 +0000</pubDate>
       <description>15 releases across 31 tracked projects, including 2 with security fixes.</description>
     </item>
     <item>
       <title>Release Radar — 26 July 2026</title>
-      <link>https://news.maahol.com/release-radar/2026-07-26.html</link>
-      <guid isPermaLink="true">https://news.maahol.com/release-radar/2026-07-26.html</guid>
+      <link>https://rajat0327.github.io/newsdesk-archive/release-radar/2026-07-26.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/release-radar/2026-07-26.html</guid>
       <pubDate>Sun, 26 Jul 2026 08:00:00 +0000</pubDate>
       <description>28 releases across 31 tracked projects, including 2 with security fixes.</description>
     </item>

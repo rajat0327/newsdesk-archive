@@ -39,13 +39,6 @@
   <a href="feed.xml">RSS</a></div>
 <div class="feed">
 <div class="item">
-  <a class="tag tag-link" href="../search.html?c=open-source&amp;g=Forks%20%26%20Splits" style="--tc:#f78166"><i style="background:#f78166"></i>Forks &amp; Splits</a>
-  <h3><a href="https://lwn.net/Articles/1108155/" rel="noopener nofollow">Redict deprecated in favor of Valkey</a></h3>
-  <p>Drew DeVault has announced the deprecation of Redict, the Redis fork created after Redis changed its license in 2024. Users are advised to migrate to Valkey, a permissively licensed Redis fork hosted by the Linux Foundation. Migration requires changing installed packages and configuration file names due to mutual compatibility between the projects.</p>
-  <div class="why"><b>Why it matters</b> — Open source license-change forks often consolidate into foundation-backed alternatives, making API compatibility the key to low-friction migrations.</div>
-  <p class="src">LWN &middot; 20 November 2026 &middot; <a href="https://lwn.net/Articles/1108155/" rel="noopener nofollow" aria-label="Read the original: Redict deprecated in favor of Valkey">Read the original &rarr;</a></p>
-</div>
-<div class="item">
   <a class="tag tag-link" href="../search.html?c=open-source&amp;g=Supply%20Chain" style="--tc:#f778ba"><i style="background:#f778ba"></i>Supply Chain</a>
   <h3><a href="https://www.microsoft.com/en-us/security/blog/2026/08/04/chaindrop-supply-chain-compromise-anatomy-self-propagating-worm/" rel="noopener nofollow">npm &#x27;Shai-Hulud&#x27; Worm Compromises Packages</a></h3>
   <p>Security researchers identified an active supply chain attack involving the &#x27;ChainDrop&#x27; / &#x27;Shai-Hulud&#x27; malware family, which compromised over 1,300 npm package versions, including Keyv and related caching libraries. The malware steals developer credentials and self-propagates by republishing modified packages.</p>
@@ -72,6 +65,13 @@
   <p>A supply chain attack, starting August 4, 2026, compromised widely used npm packages like &#x27;keyv&#x27; and &#x27;cacheable&#x27; through a GitHub account takeover, injecting a self-propagating credential-stealing worm. This &#x27;Mini Shai-Hulud&#x27; variant affected hundreds of packages with over 500 million weekly downloads.</p>
   <div class="why"><b>Why it matters</b> — Engineers must audit dependency trees, pin to versions published before August 4, 2026, and rotate all potentially exposed credentials to mitigate the spread of credential-stealing malware.</div>
   <p class="src">Snyk &middot; 04 September 2026 &middot; <a href="https://snyk.io/blog/inside-keyv-npm-compromise-preinstall-malware-trusted-provenance-ide-hooks/" rel="noopener nofollow" aria-label="Read the original: Keyv npm Packages Compromised in Attack">Read the original &rarr;</a></p>
+</div>
+<div class="item">
+  <a class="tag tag-link" href="../search.html?c=open-source&amp;g=Supply%20Chain" style="--tc:#f778ba"><i style="background:#f778ba"></i>Supply Chain</a>
+  <h3><a href="https://thehackernews.com/2026/09/crowdsec-says-tanstack-npm-attack-led.html" rel="noopener nofollow">CrowdSec Repos Copied via TanStack Attack</a></h3>
+  <p>CrowdSec disclosed on September 18, 2026, that approximately 170 of its private GitHub repositories were copied on May 22, 2026, using a former employee&#x27;s compromised GitHub OAuth token. The compromise stemmed from a May supply chain attack on TanStack npm packages that stole credentials from developer machines.</p>
+  <div class="why"><b>Why it matters</b> — Organizations must promptly revoke departing employee access and audit for long-lived credentials, as a past supply chain attack can lead to data exfiltration months later.</div>
+  <p class="src">thehackernews.com &middot; 25 September 2026 &middot; <a href="https://thehackernews.com/2026/09/crowdsec-says-tanstack-npm-attack-led.html" rel="noopener nofollow" aria-label="Read the original: CrowdSec Repos Copied via TanStack Attack">Read the original &rarr;</a></p>
 </div>
 </div>
 <div class="morelink"><a href="../search.html?c=open-source">Browse all 105 stories in this channel &rarr;</a><span>100 older stories</span></div>
