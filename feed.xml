@@ -3,13 +3,20 @@
   <title>Newsdesk</title>
   <link>https://rajat0327.github.io/newsdesk-archive</link>
   <description>Weekly digests for engineers, SAP consultants and supply chain teams. Most of what you read comes straight from an API — not from a language model.</description>
-  <lastBuildDate>Mon, 30 Nov 2026 02:36:54 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 02:38:52 +0000</lastBuildDate>
     <item>
       <title>DevOps Weekly Digest — 30 November 2026</title>
       <link>https://rajat0327.github.io/newsdesk-archive/devops/2026-11-30.html</link>
       <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/devops/2026-11-30.html</guid>
       <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
       <description>OpenAI's Agent Builder shuts down, forcing users to export workflows by November 30.</description>
+    </item>
+    <item>
+      <title>Marketing — 30 November 2026</title>
+      <link>https://rajat0327.github.io/newsdesk-archive/marketing/2026-11-30.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/marketing/2026-11-30.html</guid>
+      <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
+      <description>47 new posts across 7 marketing sources — 8 worth your time.</description>
     </item>
     <item>
       <title>Design &amp; UX — 29 November 2026</title>
@@ -346,12 +353,5 @@
       <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/release-radar/2026-11-12.html</guid>
       <pubDate>Thu, 12 Nov 2026 08:00:00 +0000</pubDate>
       <description>22 releases across 31 tracked projects, including 4 with security fixes.</description>
-    </item>
-    <item>
-      <title>Sales &amp; Revenue — 12 November 2026</title>
-      <link>https://rajat0327.github.io/newsdesk-archive/sales/2026-11-12.html</link>
-      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/sales/2026-11-12.html</guid>
-      <pubDate>Thu, 12 Nov 2026 08:00:00 +0000</pubDate>
-      <description>31 new posts across 5 go-to-market sources — 7 worth your time.</description>
     </item>
 </channel></rss>
