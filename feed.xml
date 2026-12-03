@@ -3,7 +3,14 @@
   <title>Newsdesk</title>
   <link>https://rajat0327.github.io/newsdesk-archive</link>
   <description>Weekly digests for engineers, SAP consultants and supply chain teams. Most of what you read comes straight from an API — not from a language model.</description>
-  <lastBuildDate>Wed, 02 Dec 2026 02:50:35 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 02:42:28 +0000</lastBuildDate>
+    <item>
+      <title>Release Radar — 03 December 2026</title>
+      <link>https://rajat0327.github.io/newsdesk-archive/release-radar/2026-12-03.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/release-radar/2026-12-03.html</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+      <description>39 releases across 31 tracked projects — 1 major version bump: Node.js 27.0.0-alpha.0.2.0.</description>
+    </item>
     <item>
       <title>arXiv Picks — 02 December 2026</title>
       <link>https://rajat0327.github.io/newsdesk-archive/arxiv-picks/2026-12-02.html</link>
@@ -346,12 +353,5 @@
       <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/india-tech/2026-11-15.html</guid>
       <pubDate>Sun, 15 Nov 2026 08:00:00 +0000</pubDate>
       <description>UPI MDR decision looms as India pushes deep tech and data privacy compliance.</description>
-    </item>
-    <item>
-      <title>Climate &amp; Energy — 14 November 2026</title>
-      <link>https://rajat0327.github.io/newsdesk-archive/climate/2026-11-14.html</link>
-      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/climate/2026-11-14.html</guid>
-      <pubDate>Sat, 14 Nov 2026 08:00:00 +0000</pubDate>
-      <description>67 new posts across 4 climate and energy sources — 7 worth your time.</description>
     </item>
 </channel></rss>
