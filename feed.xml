@@ -3,7 +3,7 @@
   <title>Newsdesk</title>
   <link>https://rajat0327.github.io/newsdesk-archive</link>
   <description>Weekly digests for engineers, SAP consultants and supply chain teams. Most of what you read comes straight from an API — not from a language model.</description>
-  <lastBuildDate>Thu, 03 Dec 2026 03:03:22 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 03:11:45 +0000</lastBuildDate>
     <item>
       <title>HR &amp; Payroll Tech — 03 December 2026</title>
       <link>https://rajat0327.github.io/newsdesk-archive/hr-tech/2026-12-03.html</link>
@@ -17,6 +17,13 @@
       <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/release-radar/2026-12-03.html</guid>
       <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
       <description>39 releases across 31 tracked projects — 1 major version bump: Node.js 27.0.0-alpha.0.2.0.</description>
+    </item>
+    <item>
+      <title>Sales &amp; Revenue — 03 December 2026</title>
+      <link>https://rajat0327.github.io/newsdesk-archive/sales/2026-12-03.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/sales/2026-12-03.html</guid>
+      <pubDate>Thu, 03 Dec 2026 08:00:00 +0000</pubDate>
+      <description>32 new posts across 5 go-to-market sources — 7 worth your time.</description>
     </item>
     <item>
       <title>arXiv Picks — 02 December 2026</title>
@@ -346,12 +353,5 @@
       <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/marketing/2026-11-16.html</guid>
       <pubDate>Mon, 16 Nov 2026 08:00:00 +0000</pubDate>
       <description>50 new posts across 7 marketing sources — 7 worth your time.</description>
-    </item>
-    <item>
-      <title>Design &amp; UX — 15 November 2026</title>
-      <link>https://rajat0327.github.io/newsdesk-archive/design/2026-11-15.html</link>
-      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/design/2026-11-15.html</guid>
-      <pubDate>Sun, 15 Nov 2026 08:00:00 +0000</pubDate>
-      <description>20 new posts across 4 design and research sources — 7 worth your time.</description>
     </item>
 </channel></rss>
