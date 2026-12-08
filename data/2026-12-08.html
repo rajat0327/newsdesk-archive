@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Databases &amp; Data — 08 December 2026</title>
+<meta name="description" content="60 new posts across 9 database and data engineering sources — 7 worth your time.">
+<meta property="og:title" content="Databases &amp; Data — 08 December 2026">
+<meta property="og:description" content="60 new posts across 9 database and data engineering sources — 7 worth your time.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#c22ebe">
+<link rel="canonical" href="https://rajat0327.github.io/newsdesk-archive/data/2026-12-08.html">
+<link rel="alternate" type="application/rss+xml" title="Newsdesk" href="../feed.xml">
+<link rel="stylesheet" href="../style.css">
+<style>:root{--accent:#c22ebe}</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../"><span class="dot"></span>Newsdesk</a>
+  <nav class="top-nav">
+    <a href="../search.html">Search</a>
+    <a href="../about.html">About</a>
+    <a class="sub" href="../feed.xml">RSS</a>
+  </nav>
+</div></header>
+<div class="chanbar"><div class="wrap"><details class="group"><summary>Engineering<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></summary><div class="menu wide"><a href="../devops/" style="--cc:#3d7dd8">DevOps<span>Engineering Edition</span></a><a href="../security-news/" style="--cc:#d9552f">Security<span>Exploits, Breaches &amp; Advisories</span></a><a href="../web/" style="--cc:#2d9f8c">Web<span>Browsers, Frameworks &amp; the Platform</span></a><a href="../release-radar/" style="--cc:#b8860b">Releases<span>What Shipped This Week</span></a><a href="../mobile/" style="--cc:#3fc22e">Mobile<span>iOS, Android &amp; Cross-Platform</span></a><a href="../open-source/" style="--cc:#4bac15">Open Source<span>Licences, Governance &amp; Supply Chain</span></a></div></details><details class="group" data-here><summary>Data &amp; AI<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></summary><div class="menu"><a href="../data/" style="--cc:#c22ebe" aria-current="page">Data<span>Engines, Pipelines &amp; Query Plans</span></a><a href="../arxiv-picks/" style="--cc:#8a5cd6">Papers<span>Papers Worth Reading</span></a><a href="../ai/" style="--cc:#0f9dab">AI<span>Engineering Edition</span></a></div></details><details class="group"><summary>Industries<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></summary><div class="menu"><a href="../fintech/" style="--cc:#c8519f">Fintech<span>Rails, Regulation &amp; Banking Tech</span></a><a href="../chips/" style="--cc:#38a0d6">Chips<span>Fabs, Process Nodes &amp; Accelerators</span></a><a href="../climate/" style="--cc:#b9d638">Climate<span>Grid, Storage &amp; the Transition</span></a></div></details><details class="group"><summary>Enterprise Systems<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></summary><div class="menu"><a href="../supply-chain/" style="--cc:#a2d35a">Supply Chain<span>Finance, Manufacturing, Warehousing &amp; Enterprise AI</span></a><a href="../hr-tech/" style="--cc:#7f15ac">HR Tech<span>SuccessFactors, payroll and people systems</span></a></div></details><details class="group"><summary>Go-to-Market<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></summary><div class="menu"><a href="../marketing/" style="--cc:#9f2d33">Marketing<span>Search, Content &amp; Demand</span></a><a href="../sales/" style="--cc:#9f612d">Sales<span>B2B Go-to-Market &amp; Retention</span></a></div></details><details class="group"><summary>Longform<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></summary><div class="menu"><a href="../eng-blogs/" style="--cc:#c2456f">Reading<span>From the Blogs Worth Following</span></a><a href="../craft/" style="--cc:#51c85d">Craft<span>Architecture, Practice &amp; Running Teams</span></a></div></details><a class="solo" href="../design/" style="--cc:#5a5bd3">Design</a><a class="solo" href="../india-tech/" style="--cc:#2f9e6f">India</a><a class="solo all" href="../search.html">All stories</a></div></div>
+<main class="wrap">
+<div class="hero">
+  <p class="sec" style="margin:0 0 10px"><a href="./" style="text-decoration:none;
+     color:#c22ebe;font-weight:650;font-size:13px;letter-spacing:.06em;
+     text-transform:uppercase">Databases &amp; Data</a></p>
+  <h1>08 December 2026</h1>
+  <p class="lede">60 new posts across 9 database and data engineering sources — 7 worth your time.</p>
+  <p class="meta" style="margin-top:12px">One week of Databases &amp; Data,
+     7 stories, as published.</p>
+</div>
+<div class="feed">
+<div class="item">
+  <a class="tag tag-link" href="../search.html?c=data&amp;g=Reliability" style="--tc:#f778ba"><i style="background:#f778ba"></i>Reliability</a>
+  <h2><a href="https://postgr.es/p/9G6" rel="noopener nofollow">Sajish Krishnan: I killed the primary 30 times. Patroni at defaults lost acknowledged writes twice.</a></h2>
+  <p>The author executed 30 simulated primary kills on PostgreSQL with Patroni at default settings to measure client-side failover latency and write durability. The client experienced a median wait of 22.38 seconds—driven primarily by waiting out the dead leader key TTL rather than database promotion—and lost acknowledged writes twice.</p>
+  <div class="why"><b>Why it matters</b> — Default Patroni leader key TTLs keep clients waiting over 22 seconds during failover and risk losing acknowledged writes unless synchronous replication parameters are explicitly hardened.</div>
+  <p class="src">Planet PostgreSQL &middot; 08 December 2026 &middot; <a href="https://postgr.es/p/9G6" rel="noopener nofollow" aria-label="Read the original: Sajish Krishnan: I killed the primary 30 times. Patroni at defaults lost acknowledged writes twice.">Read the original &rarr;</a></p>
+</div>
+<div class="item">
+  <a class="tag tag-link" href="../search.html?c=data&amp;g=Data%20Engineering" style="--tc:#3fb950"><i style="background:#3fb950"></i>Data Engineering</a>
+  <h2><a href="https://duckdb.org/2026/12/01/atlan-metadata-platform-duckdb.html" rel="noopener nofollow">How Atlan Moved Its Data Platform from Spark and StarRocks to DuckDB on S3</a></h2>
+  <p>Atlan migrated its data platform architecture from Spark and StarRocks to an in-process setup powered by DuckDB running directly on Parquet and Apache Iceberg files in Amazon S3. The operational and analytical platform runs on ephemeral compute, reducing platform operational costs by approximately 40%.</p>
+  <div class="why"><b>Why it matters</b> — Replacing dedicated analytical database clusters with in-process DuckDB queries against S3 object storage can reduce data infrastructure costs by 40%.</div>
+  <p class="src">DuckDB &middot; 08 December 2026 &middot; <a href="https://duckdb.org/2026/12/01/atlan-metadata-platform-duckdb.html" rel="noopener nofollow" aria-label="Read the original: How Atlan Moved Its Data Platform from Spark and StarRocks to DuckDB on S3">Read the original &rarr;</a></p>
+</div>
+<div class="item">
+  <a class="tag tag-link" href="../search.html?c=data&amp;g=Performance" style="--tc:#e3b341"><i style="background:#e3b341"></i>Performance</a>
+  <h2><a href="https://postgr.es/p/9FH" rel="noopener nofollow">Kiran Sabne: AWS RDS Proxy Session Pinning: How SET, Prepared Statements, and Advisory Locks Reduce Connection Reuse</a></h2>
+  <p>This post analyzes why application connection counts to PostgreSQL spike unexpectedly after code deployments even when query execution times remain flat. It details how AWS RDS Proxy pins client connections to backend database instances whenever session-level state changes—such as SET parameters, prepared statements, or advisory locks—are issued.</p>
+  <div class="why"><b>Why it matters</b> — Session-modifying statements like SET or advisory locks force RDS Proxy to pin backend connections to individual clients, holding database connections occupied even when the application connection is idle.</div>
+  <p class="src">Planet PostgreSQL &middot; 08 December 2026 &middot; <a href="https://postgr.es/p/9FH" rel="noopener nofollow" aria-label="Read the original: Kiran Sabne: AWS RDS Proxy Session Pinning: How SET, Prepared Statements, and Advisory Locks Reduce Connection Reuse">Read the original &rarr;</a></p>
+</div>
+<div class="item">
+  <a class="tag tag-link" href="../search.html?c=data&amp;g=Storage%20Internals" style="--tc:#f78166"><i style="background:#f78166"></i>Storage Internals</a>
+  <h2><a href="https://postgr.es/p/9G5" rel="noopener nofollow">Semyon Binev: Inside LogIndex, Part I: The Replay Engine of Shared-Storage Databases, and One Year of Optimizations on Top</a></h2>
+  <p>Shared-storage database architectures experience growing standby replica lag under high write workloads because primary backends generate WAL concurrently while the standby consumes it through a single startup process. The article details a LogIndex mechanism designed to parallelize WAL replay and reduce replica lag under write pressure.</p>
+  <div class="why"><b>Why it matters</b> — Single-threaded WAL replay on read replicas creates a high-availability bottleneck under write spikes that requires index-assisted parallel replay mechanisms.</div>
+  <p class="src">Planet PostgreSQL &middot; 08 December 2026 &middot; <a href="https://postgr.es/p/9G5" rel="noopener nofollow" aria-label="Read the original: Semyon Binev: Inside LogIndex, Part I: The Replay Engine of Shared-Storage Databases, and One Year of Optimizations on Top">Read the original &rarr;</a></p>
+</div>
+<div class="item">
+  <a class="tag tag-link" href="../search.html?c=data&amp;g=Practice" style="--tc:#8b949e"><i style="background:#8b949e"></i>Practice</a>
+  <h2><a href="https://planetscale.com/blog/what-would-postgres-do" rel="noopener nofollow">What would Postgres do?</a></h2>
+  <p>This article discusses the design challenges in building Neki, a sharded PostgreSQL proxy layer that presents a unified database interface to applications. It highlights why strict adherence to PostgreSQL query behavior, error handling, and transactional semantics is mandatory to prevent silent data corruption or invalid query responses.</p>
+  <div class="why"><b>Why it matters</b> — Sharding proxies must preserve exact target database semantics because subtle behavior divergences under edge cases lead to incorrect application query results.</div>
+  <p class="src">PlanetScale &middot; 08 December 2026 &middot; <a href="https://planetscale.com/blog/what-would-postgres-do" rel="noopener nofollow" aria-label="Read the original: What would Postgres do?">Read the original &rarr;</a></p>
+</div>
+<div class="item">
+  <a class="tag tag-link" href="../search.html?c=data&amp;g=Streaming%20%26%20CDC" style="--tc:#39d3d3"><i style="background:#39d3d3"></i>Streaming &amp; CDC</a>
+  <h2><a href="https://clickhouse.com/blog/follow-the-wal-postgres-to-analytics" rel="noopener nofollow">Follow the WAL: Postgres to analytics on ClickHouse, Snowflake and Databricks</a></h2>
+  <p>Traces how a PostgreSQL write-ahead log commit streams into ClickHouse, Snowflake, and Databricks. It examines the ingest pathways and mechanisms each analytical platform uses to make fresh transactional data available for queries.</p>
+  <div class="why"><b>Why it matters</b> — Compare CDC mechanics across target engines to weigh real-time ingestion freshness against analytical query performance.</div>
+  <p class="src">ClickHouse &middot; 08 December 2026 &middot; <a href="https://clickhouse.com/blog/follow-the-wal-postgres-to-analytics" rel="noopener nofollow" aria-label="Read the original: Follow the WAL: Postgres to analytics on ClickHouse, Snowflake and Databricks">Read the original &rarr;</a></p>
+</div>
+<div class="item">
+  <a class="tag tag-link" href="../search.html?c=data&amp;g=Performance" style="--tc:#e3b341"><i style="background:#e3b341"></i>Performance</a>
+  <h2><a href="https://clickhouse.com/blog/atlys-rebuilds-data-stack-on-clickhouse-cloud" rel="noopener nofollow">Atlys accelerates travel-visa analytics by 28x with ClickHouse Cloud</a></h2>
+  <p>Details how Atlys consolidated five disparate data pipelines onto ClickHouse Cloud to power visa operations analytics. The consolidation reduced architectural overhead and accelerated analytical queries by up to 28x.</p>
+  <div class="why"><b>Why it matters</b> — Consolidating fragmented ingestion pipelines into a single OLAP engine reduced query latency 28x while eliminating pipeline sync overhead.</div>
+  <p class="src">ClickHouse &middot; 08 December 2026 &middot; <a href="https://clickhouse.com/blog/atlys-rebuilds-data-stack-on-clickhouse-cloud" rel="noopener nofollow" aria-label="Read the original: Atlys accelerates travel-visa analytics by 28x with ClickHouse Cloud">Read the original &rarr;</a></p>
+</div>
+</div>
+<p class="signoff">It takes a surprising amount of infrastructure to keep queries off the primary.</p>
+
+<div class="cta">
+  <h3>7 stories, every Tuesday</h3>
+  <p>Published here every week. Follow by RSS to get it as it lands.</p>
+  <div class="row">
+    <a class="btn primary" href="feed.xml">Subscribe by RSS</a>
+    <a class="btn" href="./">All issues</a>
+  </div>
+</div>
+<div class="cta" style="background:none;border:0;padding:0;display:flex;
+     justify-content:space-between;gap:16px;margin-top:26px;font-size:15px">
+  <a href="2026-12-01.html">&larr; Previous issue</a>
+</div>
+</main>
+<footer><div class="wrap">
+  Built from the digest archive. Every fact links to the source it came from.
+  &middot; <a href="../about.html">How it works</a>
+  &middot; <a href="../provenance.html">Where this comes from</a>
+  &middot; <a href="../feed.xml">RSS</a>
+</div></footer>
+<script>
+(function(){
+  var groups = Array.prototype.slice.call(document.querySelectorAll('.chanbar details'));
+  groups.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(!d.open) return;
+      groups.forEach(function(o){ if(o !== d) o.open = false; });
+    });
+  });
+  document.addEventListener('click', function(ev){
+    if(ev.target.closest('.chanbar')) return;
+    groups.forEach(function(d){ d.open = false; });
+  });
+  document.addEventListener('keydown', function(ev){
+    if(ev.key === 'Escape') groups.forEach(function(d){ d.open = false; });
+  });
+})();
+
+document.addEventListener('keydown',function(e){
+  if(e.key==='/'&&!/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)){
+    e.preventDefault();location.href='../search.html';}
+});
+</script>
+</body>
+</html>
