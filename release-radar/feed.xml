@@ -3,7 +3,14 @@
   <title>Newsdesk — Release Radar</title>
   <link>https://rajat0327.github.io/newsdesk-archive/release-radar/</link>
   <description>What Shipped This Week</description>
-  <lastBuildDate>Wed, 09 Dec 2026 02:44:44 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 02:38:08 +0000</lastBuildDate>
+    <item>
+      <title>Release Radar — 10 December 2026</title>
+      <link>https://rajat0327.github.io/newsdesk-archive/release-radar/2026-12-10.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/release-radar/2026-12-10.html</guid>
+      <pubDate>Thu, 10 Dec 2026 08:00:00 +0000</pubDate>
+      <description>65 releases across 31 tracked projects — 1 major version bump: Node.js 27.0.0-alpha.0.3.0.</description>
+    </item>
     <item>
       <title>Release Radar — 03 December 2026</title>
       <link>https://rajat0327.github.io/newsdesk-archive/release-radar/2026-12-03.html</link>
