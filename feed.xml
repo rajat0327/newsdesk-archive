@@ -3,13 +3,20 @@
   <title>Newsdesk</title>
   <link>https://rajat0327.github.io/newsdesk-archive</link>
   <description>Weekly digests for engineers, SAP consultants and supply chain teams. Most of what you read comes straight from an API — not from a language model.</description>
-  <lastBuildDate>Mon, 14 Dec 2026 02:45:49 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 02:46:24 +0000</lastBuildDate>
     <item>
       <title>Fintech &amp; Payments — 14 December 2026</title>
       <link>https://rajat0327.github.io/newsdesk-archive/fintech/2026-12-14.html</link>
       <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/fintech/2026-12-14.html</guid>
       <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
       <description>61 new posts across 4 fintech and payments sources — 7 worth your time.</description>
+    </item>
+    <item>
+      <title>Marketing — 14 December 2026</title>
+      <link>https://rajat0327.github.io/newsdesk-archive/marketing/2026-12-14.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/marketing/2026-12-14.html</guid>
+      <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
+      <description>54 new posts across 7 marketing sources — 7 worth your time.</description>
     </item>
     <item>
       <title>Design &amp; UX — 13 December 2026</title>
@@ -346,12 +353,5 @@
       <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/sales/2026-11-26.html</guid>
       <pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
       <description>33 new posts across 5 go-to-market sources — 7 worth your time.</description>
-    </item>
-    <item>
-      <title>arXiv Picks — 25 November 2026</title>
-      <link>https://rajat0327.github.io/newsdesk-archive/arxiv-picks/2026-11-25.html</link>
-      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/arxiv-picks/2026-11-25.html</guid>
-      <pubDate>Wed, 25 Nov 2026 08:00:00 +0000</pubDate>
-      <description>20 papers shortlisted this week — most discussed: Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Huma (175 upvotes).</description>
     </item>
 </channel></rss>
