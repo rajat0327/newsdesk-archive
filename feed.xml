@@ -3,13 +3,20 @@
   <title>Newsdesk</title>
   <link>https://rajat0327.github.io/newsdesk-archive</link>
   <description>Weekly digests for engineers, SAP consultants and supply chain teams. Most of what you read comes straight from an API — not from a language model.</description>
-  <lastBuildDate>Tue, 15 Dec 2026 02:44:16 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 02:44:34 +0000</lastBuildDate>
     <item>
       <title>Chips &amp; Silicon — 15 December 2026</title>
       <link>https://rajat0327.github.io/newsdesk-archive/chips/2026-12-15.html</link>
       <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/chips/2026-12-15.html</guid>
       <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
       <description>69 new posts across 3 semiconductor sources — 4 worth your time.</description>
+    </item>
+    <item>
+      <title>Databases &amp; Data — 15 December 2026</title>
+      <link>https://rajat0327.github.io/newsdesk-archive/data/2026-12-15.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/data/2026-12-15.html</guid>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+      <description>79 new posts across 9 database and data engineering sources — 7 worth your time.</description>
     </item>
     <item>
       <title>Fintech &amp; Payments — 14 December 2026</title>
@@ -346,12 +353,5 @@
       <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/hr-tech/2026-11-26.html</guid>
       <pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
       <description>41 new posts across 4 HR and SuccessFactors sources — 11 worth your time.</description>
-    </item>
-    <item>
-      <title>Release Radar — 26 November 2026</title>
-      <link>https://rajat0327.github.io/newsdesk-archive/release-radar/2026-11-26.html</link>
-      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/release-radar/2026-11-26.html</guid>
-      <pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
-      <description>41 releases across 31 tracked projects, including 3 with security fixes.</description>
     </item>
 </channel></rss>

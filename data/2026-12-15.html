@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Databases &amp; Data — 15 December 2026</title>
+<meta name="description" content="79 new posts across 9 database and data engineering sources — 7 worth your time.">
+<meta property="og:title" content="Databases &amp; Data — 15 December 2026">
+<meta property="og:description" content="79 new posts across 9 database and data engineering sources — 7 worth your time.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#c22ebe">
+<link rel="canonical" href="https://rajat0327.github.io/newsdesk-archive/data/2026-12-15.html">
+<link rel="alternate" type="application/rss+xml" title="Newsdesk" href="../feed.xml">
+<link rel="stylesheet" href="../style.css">
+<style>:root{--accent:#c22ebe}</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="../"><span class="dot"></span>Newsdesk</a>
+  <nav class="top-nav">
+    <a href="../search.html">Search</a>
+    <a href="../about.html">About</a>
+    <a class="sub" href="../feed.xml">RSS</a>
+  </nav>
+</div></header>
+<div class="chanbar"><div class="wrap"><details class="group"><summary>Engineering<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></summary><div class="menu wide"><a href="../devops/" style="--cc:#3d7dd8">DevOps<span>Engineering Edition</span></a><a href="../security-news/" style="--cc:#d9552f">Security<span>Exploits, Breaches &amp; Advisories</span></a><a href="../web/" style="--cc:#2d9f8c">Web<span>Browsers, Frameworks &amp; the Platform</span></a><a href="../release-radar/" style="--cc:#b8860b">Releases<span>What Shipped This Week</span></a><a href="../mobile/" style="--cc:#3fc22e">Mobile<span>iOS, Android &amp; Cross-Platform</span></a><a href="../open-source/" style="--cc:#4bac15">Open Source<span>Licences, Governance &amp; Supply Chain</span></a></div></details><details class="group" data-here><summary>Data &amp; AI<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></summary><div class="menu"><a href="../data/" style="--cc:#c22ebe" aria-current="page">Data<span>Engines, Pipelines &amp; Query Plans</span></a><a href="../arxiv-picks/" style="--cc:#8a5cd6">Papers<span>Papers Worth Reading</span></a><a href="../ai/" style="--cc:#0f9dab">AI<span>Engineering Edition</span></a></div></details><details class="group"><summary>Industries<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></summary><div class="menu"><a href="../fintech/" style="--cc:#c8519f">Fintech<span>Rails, Regulation &amp; Banking Tech</span></a><a href="../chips/" style="--cc:#38a0d6">Chips<span>Fabs, Process Nodes &amp; Accelerators</span></a><a href="../climate/" style="--cc:#b9d638">Climate<span>Grid, Storage &amp; the Transition</span></a></div></details><details class="group"><summary>Enterprise Systems<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></summary><div class="menu"><a href="../supply-chain/" style="--cc:#a2d35a">Supply Chain<span>Finance, Manufacturing, Warehousing &amp; Enterprise AI</span></a><a href="../hr-tech/" style="--cc:#7f15ac">HR Tech<span>SuccessFactors, payroll and people systems</span></a></div></details><details class="group"><summary>Go-to-Market<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></summary><div class="menu"><a href="../marketing/" style="--cc:#9f2d33">Marketing<span>Search, Content &amp; Demand</span></a><a href="../sales/" style="--cc:#9f612d">Sales<span>B2B Go-to-Market &amp; Retention</span></a></div></details><details class="group"><summary>Longform<svg viewBox="0 0 10 6" aria-hidden="true"><path d="M1 1l4 4 4-4"/></svg></summary><div class="menu"><a href="../eng-blogs/" style="--cc:#c2456f">Reading<span>From the Blogs Worth Following</span></a><a href="../craft/" style="--cc:#51c85d">Craft<span>Architecture, Practice &amp; Running Teams</span></a></div></details><a class="solo" href="../design/" style="--cc:#5a5bd3">Design</a><a class="solo" href="../india-tech/" style="--cc:#2f9e6f">India</a><a class="solo all" href="../search.html">All stories</a></div></div>
+<main class="wrap">
+<div class="hero">
+  <p class="sec" style="margin:0 0 10px"><a href="./" style="text-decoration:none;
+     color:#c22ebe;font-weight:650;font-size:13px;letter-spacing:.06em;
+     text-transform:uppercase">Databases &amp; Data</a></p>
+  <h1>15 December 2026</h1>
+  <p class="lede">79 new posts across 9 database and data engineering sources — 7 worth your time.</p>
+  <p class="meta" style="margin-top:12px">One week of Databases &amp; Data,
+     7 stories, as published.</p>
+</div>
+<div class="feed">
+<div class="item">
+  <a class="tag tag-link" href="../search.html?c=data&amp;g=Storage%20Internals" style="--tc:#f78166"><i style="background:#f78166"></i>Storage Internals</a>
+  <h2><a href="https://postgr.es/p/9Hr" rel="noopener nofollow">Semyon Binev: Inside LogIndex, Part II: Locks on the Replica Read Path and How We Removed Them</a></h2>
+  <p>Analyzes the lock contention on the replica read path in PostgreSQL/PolarDB, explaining how page redo decisions were previously bottlenecked by spinlocks. It details the engineering changes made to eliminate these spinlocks, including seqlocks, on the page evaluation path.</p>
+  <div class="why"><b>Why it matters</b> — Removing spinlocks from the hot page-redo decision path on read replicas eliminates lock contention bottlenecks during concurrent read scaling.</div>
+  <p class="src">Planet PostgreSQL &middot; 15 December 2026 &middot; <a href="https://postgr.es/p/9Hr" rel="noopener nofollow" aria-label="Read the original: Semyon Binev: Inside LogIndex, Part II: Locks on the Replica Read Path and How We Removed Them">Read the original &rarr;</a></p>
+</div>
+<div class="item">
+  <a class="tag tag-link" href="../search.html?c=data&amp;g=Analytics%20%26%20OLAP" style="--tc:#d2a8ff"><i style="background:#d2a8ff"></i>Analytics &amp; OLAP</a>
+  <h2><a href="https://clickhouse.com/blog/tractian-trillion-sensor-readings-clickhouse-cloud" rel="noopener nofollow">How Tractian runs 1.05 trillion sensor readings, and all the analytics around them, on ClickHouse Cloud</a></h2>
+  <p>Describes how Tractian architecturalized ClickHouse Cloud to ingest and query 1.05 trillion sensor readings. The implementation reduced fleet-wide analytical query runtimes from three hours to under a single second.</p>
+  <div class="why"><b>Why it matters</b> — Columnar storage layouts tuned for time-series telemetry can accelerate fleet-wide aggregation queries over trillion-row datasets from hours to sub-second latencies.</div>
+  <p class="src">ClickHouse &middot; 15 December 2026 &middot; <a href="https://clickhouse.com/blog/tractian-trillion-sensor-readings-clickhouse-cloud" rel="noopener nofollow" aria-label="Read the original: How Tractian runs 1.05 trillion sensor readings, and all the analytics around them, on ClickHouse Cloud">Read the original &rarr;</a></p>
+</div>
+<div class="item">
+  <a class="tag tag-link" href="../search.html?c=data&amp;g=Postgres" style="--tc:#58a6ff"><i style="background:#58a6ff"></i>Postgres</a>
+  <h2><a href="https://postgr.es/p/9Hp" rel="noopener nofollow">Radim Marek: The (SELECT ...) in your RLS policy</a></h2>
+  <p>Examines PostgreSQL Row-Level Security (RLS) query optimization and the planner mechanics behind common security policy guidelines. It analyzes how wrapping dynamic context calls like auth.uid() or current_setting() in a scalar subquery (SELECT ...) alters how the planner evaluates the expression.</p>
+  <div class="why"><b>Why it matters</b> — Wrapping dynamic security functions in a scalar subquery forces the query planner to treat the value as a stable subquery result rather than re-evaluating it per row.</div>
+  <p class="src">Planet PostgreSQL &middot; 15 December 2026 &middot; <a href="https://postgr.es/p/9Hp" rel="noopener nofollow" aria-label="Read the original: Radim Marek: The (SELECT ...) in your RLS policy">Read the original &rarr;</a></p>
+</div>
+<div class="item">
+  <a class="tag tag-link" href="../search.html?c=data&amp;g=Practice" style="--tc:#8b949e"><i style="background:#8b949e"></i>Practice</a>
+  <h2><a href="https://postgr.es/p/9Hm" rel="noopener nofollow">Jan Kristof Nidzwetzki: Tracing PostgreSQL Production Builds with eBPF and DWARF</a></h2>
+  <p>Explores tracing PostgreSQL internals on production systems running optimized, stripped binaries without debug symbols. It outlines how to leverage eBPF and DWARF unwinding to inspect database lock acquisition and internal states.</p>
+  <div class="why"><b>Why it matters</b> — Combining eBPF with DWARF unwinding allows low-overhead internal database diagnostics directly on optimized production binaries without requiring debug builds.</div>
+  <p class="src">Planet PostgreSQL &middot; 15 December 2026 &middot; <a href="https://postgr.es/p/9Hm" rel="noopener nofollow" aria-label="Read the original: Jan Kristof Nidzwetzki: Tracing PostgreSQL Production Builds with eBPF and DWARF">Read the original &rarr;</a></p>
+</div>
+<div class="item">
+  <a class="tag tag-link" href="../search.html?c=data&amp;g=Reliability" style="--tc:#f778ba"><i style="background:#f778ba"></i>Reliability</a>
+  <h2><a href="https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x" rel="noopener nofollow">Why Postgres synchronous replication doesn&#x27;t have to cost 3x</a></h2>
+  <p>Discusses high-availability PostgreSQL topologies and synchronous replication overhead. It presents an architecture using a lightweight WalListener alongside a single standby node to deliver zero-data-loss failover without incurring a 3x compute cost multiplier.</p>
+  <div class="why"><b>Why it matters</b> — Offloading replication management to a lightweight WAL listener avoids the 3-node compute penalty while preserving zero-data-loss synchronous commit guarantees.</div>
+  <p class="src">ClickHouse &middot; 15 December 2026 &middot; <a href="https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x" rel="noopener nofollow" aria-label="Read the original: Why Postgres synchronous replication doesn&#x27;t have to cost 3x">Read the original &rarr;</a></p>
+</div>
+<div class="item">
+  <a class="tag tag-link" href="../search.html?c=data&amp;g=Performance" style="--tc:#e3b341"><i style="background:#e3b341"></i>Performance</a>
+  <h2><a href="https://redis.io/blog/redis-on-arm-graviton5-serves-16-27percent-more-agent-context-fetches-per-dollar/" rel="noopener nofollow">Redis on Arm: Graviton5 serves 16–27% more agent context fetches per dollar</a></h2>
+  <p>Presents benchmark results comparing Redis 8.10.1 workloads running on AWS Graviton5 Arm instances against top x86 processors. The testing evaluates throughput and price-performance metrics specifically for high-frequency context retrieval operations.</p>
+  <div class="why"><b>Why it matters</b> — Arm-based Graviton5 hardware yields 16–27% better price-performance than x86 for memory-bound key-value retrieval workloads.</div>
+  <p class="src">Redis &middot; 15 December 2026 &middot; <a href="https://redis.io/blog/redis-on-arm-graviton5-serves-16-27percent-more-agent-context-fetches-per-dollar/" rel="noopener nofollow" aria-label="Read the original: Redis on Arm: Graviton5 serves 16–27% more agent context fetches per dollar">Read the original &rarr;</a></p>
+</div>
+<div class="item">
+  <a class="tag tag-link" href="../search.html?c=data&amp;g=Storage%20Internals" style="--tc:#f78166"><i style="background:#f78166"></i>Storage Internals</a>
+  <h2><a href="https://redis.io/blog/more-room-for-your-data-and-simpler-application-workflows-in-redis-812/" rel="noopener nofollow">More room for your data and simpler application workflows in Redis 8.12</a></h2>
+  <p>Breaks down internal data structure efficiency changes in Redis 8.12. It reports performance metrics showing compressed bitmaps delivering 5.4x BITCOUNT throughput while reducing RAM consumption by 57%.</p>
+  <div class="why"><b>Why it matters</b> — Bitmap structure compression can simultaneously reduce memory consumption by over half and increase calculation throughput through optimized instruction execution.</div>
+  <p class="src">Redis &middot; 15 December 2026 &middot; <a href="https://redis.io/blog/more-room-for-your-data-and-simpler-application-workflows-in-redis-812/" rel="noopener nofollow" aria-label="Read the original: More room for your data and simpler application workflows in Redis 8.12">Read the original &rarr;</a></p>
+</div>
+</div>
+<p class="signoff">Shaving microseconds off the replica path while someone puts a subquery in row-level security.</p>
+
+<div class="cta">
+  <h3>7 stories, every Tuesday</h3>
+  <p>Published here every week. Follow by RSS to get it as it lands.</p>
+  <div class="row">
+    <a class="btn primary" href="feed.xml">Subscribe by RSS</a>
+    <a class="btn" href="./">All issues</a>
+  </div>
+</div>
+<div class="cta" style="background:none;border:0;padding:0;display:flex;
+     justify-content:space-between;gap:16px;margin-top:26px;font-size:15px">
+  <a href="2026-12-08.html">&larr; Previous issue</a>
+</div>
+</main>
+<footer><div class="wrap">
+  Built from the digest archive. Every fact links to the source it came from.
+  &middot; <a href="../about.html">How it works</a>
+  &middot; <a href="../provenance.html">Where this comes from</a>
+  &middot; <a href="../feed.xml">RSS</a>
+</div></footer>
+<script>
+(function(){
+  var groups = Array.prototype.slice.call(document.querySelectorAll('.chanbar details'));
+  groups.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(!d.open) return;
+      groups.forEach(function(o){ if(o !== d) o.open = false; });
+    });
+  });
+  document.addEventListener('click', function(ev){
+    if(ev.target.closest('.chanbar')) return;
+    groups.forEach(function(d){ d.open = false; });
+  });
+  document.addEventListener('keydown', function(ev){
+    if(ev.key === 'Escape') groups.forEach(function(d){ d.open = false; });
+  });
+})();
+
+document.addEventListener('keydown',function(e){
+  if(e.key==='/'&&!/^(INPUT|TEXTAREA)$/.test(document.activeElement.tagName)){
+    e.preventDefault();location.href='../search.html';}
+});
+</script>
+</body>
+</html>
