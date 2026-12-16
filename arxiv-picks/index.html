@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>arXiv Picks — Papers Worth Reading</title>
-<meta name="description" content="Papers Worth Reading. 108 stories across 18 issues.">
+<meta name="description" content="Papers Worth Reading. 114 stories across 19 issues.">
 <meta property="og:title" content="arXiv Picks — Papers Worth Reading">
-<meta property="og:description" content="Papers Worth Reading. 108 stories across 18 issues.">
+<meta property="og:description" content="Papers Worth Reading. 114 stories across 19 issues.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#8a5cd6">
 <link rel="alternate" type="application/rss+xml" title="Newsdesk" href="../feed.xml">
@@ -28,8 +28,8 @@
   <h1>arXiv Picks</h1>
   <p class="lede">Papers Worth Reading. Published every
      <b>Wednesday</b>, here and by RSS.</p>
-  <p class="stats"><span><b>108</b> stories</span>
-     <span><b>18</b> issues</span>
+  <p class="stats"><span><b>114</b> stories</span>
+     <span><b>19</b> issues</span>
      <span><b>8</b> categories</span></p>
   <p style="margin-top:16px"><a class="tag tag-link" href="../search.html?c=arxiv-picks&amp;g=LLMs%20%26%20Reasoning" style="--tc:#d2a8ff"><i style="background:#d2a8ff"></i>LLMs &amp; Reasoning</a> <a class="tag tag-link" href="../search.html?c=arxiv-picks&amp;g=Agents%20%26%20Tools" style="--tc:#58a6ff"><i style="background:#58a6ff"></i>Agents &amp; Tools</a> <a class="tag tag-link" href="../search.html?c=arxiv-picks&amp;g=Training%20%26%20Efficiency" style="--tc:#39d3d3"><i style="background:#39d3d3"></i>Training &amp; Efficiency</a> <a class="tag tag-link" href="../search.html?c=arxiv-picks&amp;g=Multimodal" style="--tc:#f778ba"><i style="background:#f778ba"></i>Multimodal</a> <a class="tag tag-link" href="../search.html?c=arxiv-picks&amp;g=Evaluation%20%26%20Benchmarks" style="--tc:#3fb950"><i style="background:#3fb950"></i>Evaluation &amp; Benchmarks</a> <a class="tag tag-link" href="../search.html?c=arxiv-picks&amp;g=Safety%20%26%20Alignment" style="--tc:#f78166"><i style="background:#f78166"></i>Safety &amp; Alignment</a> <a class="tag tag-link" href="../search.html?c=arxiv-picks&amp;g=Systems%20%26%20Inference" style="--tc:#79c0ff"><i style="background:#79c0ff"></i>Systems &amp; Inference</a> <a class="tag tag-link" href="../search.html?c=arxiv-picks&amp;g=Research" style="--tc:#8b949e"><i style="background:#8b949e"></i>Research</a></p>
 </div>
@@ -38,6 +38,13 @@
 <div class="sec"><h2>Top stories</h2><div class="rule"></div>
   <a href="feed.xml">RSS</a></div>
 <div class="feed">
+<div class="item">
+  <a class="tag tag-link" href="../search.html?c=arxiv-picks&amp;g=Safety%20%26%20Alignment" style="--tc:#f78166"><i style="background:#f78166"></i>Safety &amp; Alignment</a>
+  <h3><a href="https://arxiv.org/abs/2612.16507" rel="noopener nofollow">Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models</a></h3>
+  <p>This paper uncovers vulnerability transferability among decision models adapted from common base checkpoints. It shows that adversarial perturbations crafted against a public fine-tuned model successfully transfer to private target models derived from the same backbone checkpoint.</p>
+  <div class="why"><b>Why it matters</b> — Fine-tuning different models from the same open backbone leaves them exposed to sibling attacks crafted on any publicly available fine-tune of that base checkpoint.</div>
+  <p class="src">arXiv &middot; 16 December 2026 &middot; <a href="https://arxiv.org/abs/2612.16507" rel="noopener nofollow" aria-label="Read the original: Cheap to Adapt, Easy to Attack: Shared Adversarial Vulnerabilities Across Typed Decision Models">Read the original &rarr;</a></p>
+</div>
 <div class="item">
   <a class="tag tag-link" href="../search.html?c=arxiv-picks&amp;g=LLMs%20%26%20Reasoning" style="--tc:#d2a8ff"><i style="background:#d2a8ff"></i>LLMs &amp; Reasoning</a>
   <h3><a href="https://arxiv.org/abs/2610.33512" rel="noopener nofollow">Eat Your Precision: Precision Objective Mitigates Reward Hacking in Rubric-based RL</a></h3>
@@ -66,22 +73,16 @@
   <div class="why"><b>Why it matters</b> — Replacing attention caches with state-space sequence models in autoregressive motion diffusion eliminates quadratic KV cache memory growth during long-horizon control.</div>
   <p class="src">arXiv &middot; 25 November 2026 &middot; <a href="https://arxiv.org/abs/2611.29897" rel="noopener nofollow" aria-label="Read the original: Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control">Read the original &rarr;</a></p>
 </div>
-<div class="item">
-  <a class="tag tag-link" href="../search.html?c=arxiv-picks&amp;g=Multimodal" style="--tc:#f778ba"><i style="background:#f778ba"></i>Multimodal</a>
-  <h3><a href="https://arxiv.org/abs/2611.40926" rel="noopener nofollow">Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory</a></h3>
-  <p>Youtu-VL 2.0 introduces a native multimodal MoE architecture incorporating visual features into a shared autoregressive decoder. The design interleaves Key-Difference Attention (KDA) and gated Dynamic Sparse Attention (DSA) layers at a 3:1 ratio while pairing fixed-size recurrent states with latent-compressed key-value caches.</p>
-  <div class="why"><b>Why it matters</b> — Interleaving KDA and gated DSA layers at a 3:1 ratio while pairing fixed-size recurrent states with compressed KV caches allows scaling multimodal MoE context capacity without linear memory growth.</div>
-  <p class="src">arXiv &middot; 02 December 2026 &middot; <a href="https://arxiv.org/abs/2611.40926" rel="noopener nofollow" aria-label="Read the original: Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory">Read the original &rarr;</a></p>
 </div>
-</div>
-<div class="morelink"><a href="../search.html?c=arxiv-picks">Browse all 108 stories in this channel &rarr;</a><span>103 older stories</span></div>
+<div class="morelink"><a href="../search.html?c=arxiv-picks">Browse all 114 stories in this channel &rarr;</a><span>109 older stories</span></div>
 
-<p class="signoff">We are already optimizing the performance of agents we have yet to properly secure.</p>
+<p class="signoff">Another round of papers fixing problems created by last month&#x27;s breakthroughs.</p>
 
 <div class="sec"><h2>Weekly editions</h2><div class="rule"></div></div>
 <p class="editions-note">Each edition is one week's digest exactly as it was
    published — a summary of the week, then the stories.</p>
 <ul class="issues">
+  <li><a class="edition" href="2026-12-16.html"><span class="d">16 December 2026</span><span class="h">20 papers shortlisted this week — most discussed: OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of (140 upvotes).</span><span class="n">6 stories &rarr;</span></a></li>
   <li><a class="edition" href="2026-12-09.html"><span class="d">09 December 2026</span><span class="h">20 papers shortlisted this week — most discussed: Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming (160 upvotes).</span><span class="n">6 stories &rarr;</span></a></li>
   <li><a class="edition" href="2026-12-02.html"><span class="d">02 December 2026</span><span class="h">20 papers shortlisted this week — most discussed: AAAWorld: How Far Are We From Generating AAA Games With a Single Promp (105 upvotes).</span><span class="n">6 stories &rarr;</span></a></li>
   <li><a class="edition" href="2026-11-25.html"><span class="d">25 November 2026</span><span class="h">20 papers shortlisted this week — most discussed: Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Huma (175 upvotes).</span><span class="n">6 stories &rarr;</span></a></li>
