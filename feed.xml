@@ -3,13 +3,20 @@
   <title>Newsdesk</title>
   <link>https://rajat0327.github.io/newsdesk-archive</link>
   <description>Weekly digests for engineers, SAP consultants and supply chain teams. Most of what you read comes straight from an API — not from a language model.</description>
-  <lastBuildDate>Wed, 16 Dec 2026 02:36:31 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 02:37:10 +0000</lastBuildDate>
     <item>
       <title>arXiv Picks — 16 December 2026</title>
       <link>https://rajat0327.github.io/newsdesk-archive/arxiv-picks/2026-12-16.html</link>
       <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/arxiv-picks/2026-12-16.html</guid>
       <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
       <description>20 papers shortlisted this week — most discussed: OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of (140 upvotes).</description>
+    </item>
+    <item>
+      <title>Web &amp; Frontend — 16 December 2026</title>
+      <link>https://rajat0327.github.io/newsdesk-archive/web/2026-12-16.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/web/2026-12-16.html</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:00 +0000</pubDate>
+      <description>27 new posts across 9 web platform sources — 7 worth your time.</description>
     </item>
     <item>
       <title>Chips &amp; Silicon — 15 December 2026</title>
@@ -346,12 +353,5 @@
       <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/ai/2026-11-27.html</guid>
       <pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
       <description>45 new posts across 7 AI lab and practitioner sources — 8 worth your time.</description>
-    </item>
-    <item>
-      <title>Mobile — 27 November 2026</title>
-      <link>https://rajat0327.github.io/newsdesk-archive/mobile/2026-11-27.html</link>
-      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/mobile/2026-11-27.html</guid>
-      <pubDate>Fri, 27 Nov 2026 08:00:00 +0000</pubDate>
-      <description>10 new posts across 4 mobile platform sources — 6 worth your time.</description>
     </item>
 </channel></rss>
