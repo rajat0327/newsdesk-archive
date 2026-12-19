@@ -3,13 +3,20 @@
   <title>Newsdesk</title>
   <link>https://rajat0327.github.io/newsdesk-archive</link>
   <description>Weekly digests for engineers, SAP consultants and supply chain teams. Most of what you read comes straight from an API — not from a language model.</description>
-  <lastBuildDate>Sat, 19 Dec 2026 02:37:30 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 02:41:40 +0000</lastBuildDate>
     <item>
       <title>Craft &amp; Leadership — 19 December 2026</title>
       <link>https://rajat0327.github.io/newsdesk-archive/craft/2026-12-19.html</link>
       <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/craft/2026-12-19.html</guid>
       <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
       <description>52 new posts across 10 practice and leadership sources — 5 worth your time.</description>
+    </item>
+    <item>
+      <title>Engineering Reading — 19 December 2026</title>
+      <link>https://rajat0327.github.io/newsdesk-archive/eng-blogs/2026-12-19.html</link>
+      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/eng-blogs/2026-12-19.html</guid>
+      <pubDate>Sat, 19 Dec 2026 08:00:00 +0000</pubDate>
+      <description>24 new posts across 9 engineering blogs — 7 worth your time.</description>
     </item>
     <item>
       <title>AI Tech Weekly Digest — 18 December 2026</title>
@@ -346,12 +353,5 @@
       <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/security-news/2026-12-01.html</guid>
       <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
       <description>18 vulnerabilities added to CISA's exploited-in-the-wild catalog this week.</description>
-    </item>
-    <item>
-      <title>DevOps Weekly Digest — 30 November 2026</title>
-      <link>https://rajat0327.github.io/newsdesk-archive/devops/2026-11-30.html</link>
-      <guid isPermaLink="true">https://rajat0327.github.io/newsdesk-archive/devops/2026-11-30.html</guid>
-      <pubDate>Mon, 30 Nov 2026 08:00:00 +0000</pubDate>
-      <description>OpenAI's Agent Builder shuts down, forcing users to export workflows by November 30.</description>
     </item>
 </channel></rss>

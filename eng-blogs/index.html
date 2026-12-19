@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Engineering Reading — From the Blogs Worth Following</title>
-<meta name="description" content="From the Blogs Worth Following. 129 stories across 19 issues.">
+<meta name="description" content="From the Blogs Worth Following. 136 stories across 20 issues.">
 <meta property="og:title" content="Engineering Reading — From the Blogs Worth Following">
-<meta property="og:description" content="From the Blogs Worth Following. 129 stories across 19 issues.">
+<meta property="og:description" content="From the Blogs Worth Following. 136 stories across 20 issues.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#c2456f">
 <link rel="alternate" type="application/rss+xml" title="Newsdesk" href="../feed.xml">
@@ -28,8 +28,8 @@
   <h1>Engineering Reading</h1>
   <p class="lede">From the Blogs Worth Following. Published every
      <b>Saturday</b>, here and by RSS.</p>
-  <p class="stats"><span><b>129</b> stories</span>
-     <span><b>19</b> issues</span>
+  <p class="stats"><span><b>136</b> stories</span>
+     <span><b>20</b> issues</span>
      <span><b>7</b> categories</span></p>
   <p style="margin-top:16px"><a class="tag tag-link" href="../search.html?c=eng-blogs&amp;g=Architecture" style="--tc:#58a6ff"><i style="background:#58a6ff"></i>Architecture</a> <a class="tag tag-link" href="../search.html?c=eng-blogs&amp;g=Data%20%26%20ML" style="--tc:#d2a8ff"><i style="background:#d2a8ff"></i>Data &amp; ML</a> <a class="tag tag-link" href="../search.html?c=eng-blogs&amp;g=Infrastructure" style="--tc:#3fb950"><i style="background:#3fb950"></i>Infrastructure</a> <a class="tag tag-link" href="../search.html?c=eng-blogs&amp;g=Performance" style="--tc:#39d3d3"><i style="background:#39d3d3"></i>Performance</a> <a class="tag tag-link" href="../search.html?c=eng-blogs&amp;g=Reliability" style="--tc:#f78166"><i style="background:#f78166"></i>Reliability</a> <a class="tag tag-link" href="../search.html?c=eng-blogs&amp;g=Developer%20Experience" style="--tc:#f778ba"><i style="background:#f778ba"></i>Developer Experience</a> <a class="tag tag-link" href="../search.html?c=eng-blogs&amp;g=Practice%20%26%20Craft" style="--tc:#79c0ff"><i style="background:#79c0ff"></i>Practice &amp; Craft</a></p>
 </div>
@@ -38,6 +38,20 @@
 <div class="sec"><h2>Top stories</h2><div class="rule"></div>
   <a href="feed.xml">RSS</a></div>
 <div class="feed">
+<div class="item">
+  <a class="tag tag-link" href="../search.html?c=eng-blogs&amp;g=Reliability" style="--tc:#f78166"><i style="background:#f78166"></i>Reliability</a>
+  <h3><a href="https://blog.cloudflare.com/bgp-during-rpki-outage/" rel="noopener nofollow">Observing BGP during an RPKI outage</a></h3>
+  <p>Cloudflare and RIPE NCC analyze the BGP routing behavior observed during an RPKI certificate renewal outage on November 18, 2026. The article breaks down the operational impact on network paths when cryptographic route validation fails across internet infrastructure.</p>
+  <div class="why"><b>Why it matters</b> — RPKI certificate renewal failures can degrade BGP routing stability, demonstrating the necessity of monitoring control-plane telemetry during trust-anchor updates.</div>
+  <p class="src">Cloudflare &middot; 19 December 2026 &middot; <a href="https://blog.cloudflare.com/bgp-during-rpki-outage/" rel="noopener nofollow" aria-label="Read the original: Observing BGP during an RPKI outage">Read the original &rarr;</a></p>
+</div>
+<div class="item">
+  <a class="tag tag-link" href="../search.html?c=eng-blogs&amp;g=Architecture" style="--tc:#58a6ff"><i style="background:#58a6ff"></i>Architecture</a>
+  <h3><a href="https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/" rel="noopener nofollow">From Batch to Streaming: Reusing a Migration Methodology at Meta Scale</a></h3>
+  <p>Meta details how it adapted its data ingestion migration framework to transition ads ranking pipelines from batch to streaming. The post breaks down which components of the migration framework were reused, what had to be built from scratch, and lessons learned for future large-scale architecture shifts.</p>
+  <div class="why"><b>Why it matters</b> — Reusing proven migration frameworks across different data pipelines reduces architectural risk and engineering overhead during massive batch-to-streaming transitions.</div>
+  <p class="src">Meta &middot; 19 December 2026 &middot; <a href="https://engineering.fb.com/2026/12/14/data-infrastructure/from-batch-to-streaming-reusing-a-migration-methodology-at-meta-scale/" rel="noopener nofollow" aria-label="Read the original: From Batch to Streaming: Reusing a Migration Methodology at Meta Scale">Read the original &rarr;</a></p>
+</div>
 <div class="item">
   <a class="tag tag-link" href="../search.html?c=eng-blogs&amp;g=Reliability" style="--tc:#f78166"><i style="background:#f78166"></i>Reliability</a>
   <h3><a href="https://blog.cloudflare.com/emudhra-patching/" rel="noopener nofollow">4 real? Tracking exploitation and patching of eMudhra’s weak keys</a></h3>
@@ -59,28 +73,16 @@
   <div class="why"><b>Why it matters</b> — Migrating AWS accounts across organizational boundaries requires careful sequencing to prevent the automatic revocation of RAM shares and data lake permissions.</div>
   <p class="src">AWS Architecture &middot; 29 August 2026 &middot; <a href="https://aws.amazon.com/blogs/architecture/how-a-global-payment-processor-preserved-aws-ram-shares-and-lake-formation-permissions-during-an-aws-organizations-migration/" rel="noopener nofollow" aria-label="Read the original: How a global payment processor preserved AWS RAM shares and Lake Formation permissions during an AWS Organizations migration">Read the original &rarr;</a></p>
 </div>
-<div class="item">
-  <a class="tag tag-link" href="../search.html?c=eng-blogs&amp;g=Reliability" style="--tc:#f78166"><i style="background:#f78166"></i>Reliability</a>
-  <h3><a href="https://blog.cloudflare.com/containers-cross-tenant-vulnerability/" rel="noopener nofollow">How Cloudflare addressed a cross-tenant data exposure vulnerability in Containers</a></h3>
-  <p>A detailed security write-up of a cross-tenant data exposure vulnerability in Cloudflare Containers. It covers the technical discovery via a bug bounty and the subsequent remediation steps.</p>
-  <div class="why"><b>Why it matters</b> — Multi-tenant container platforms must implement strict isolation to prevent cross-tenant data leaks, highlighting the value of bug bounty programs in finding edge-case vulnerabilities.</div>
-  <p class="src">Cloudflare &middot; 26 September 2026 &middot; <a href="https://blog.cloudflare.com/containers-cross-tenant-vulnerability/" rel="noopener nofollow" aria-label="Read the original: How Cloudflare addressed a cross-tenant data exposure vulnerability in Containers">Read the original &rarr;</a></p>
 </div>
-<div class="item">
-  <a class="tag tag-link" href="../search.html?c=eng-blogs&amp;g=Reliability" style="--tc:#f78166"><i style="background:#f78166"></i>Reliability</a>
-  <h3><a href="https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/" rel="noopener nofollow">September 29 Outage Incident Report: What we learnt</a></h3>
-  <p>Spotify published an incident report detailing an outage on September 29 that disrupted user access to its platform. The post outlines what occurred during the disruption and the lessons learned from the incident.</p>
-  <p class="src">Spotify &middot; 28 November 2026 &middot; <a href="https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt/" rel="noopener nofollow" aria-label="Read the original: September 29 Outage Incident Report: What we learnt">Read the original &rarr;</a></p>
-</div>
-</div>
-<div class="morelink"><a href="../search.html?c=eng-blogs">Browse all 129 stories in this channel &rarr;</a><span>124 older stories</span></div>
+<div class="morelink"><a href="../search.html?c=eng-blogs">Browse all 136 stories in this channel &rarr;</a><span>131 older stories</span></div>
 
-<p class="signoff">Looks like everyone is busy rewriting inference engines to save two milliwatts.</p>
+<p class="signoff">We are currently building the guardrails for the agents we have already deployed.</p>
 
 <div class="sec"><h2>Weekly editions</h2><div class="rule"></div></div>
 <p class="editions-note">Each edition is one week's digest exactly as it was
    published — a summary of the week, then the stories.</p>
 <ul class="issues">
+  <li><a class="edition" href="2026-12-19.html"><span class="d">19 December 2026</span><span class="h">24 new posts across 9 engineering blogs — 7 worth your time.</span><span class="n">7 stories &rarr;</span></a></li>
   <li><a class="edition" href="2026-12-12.html"><span class="d">12 December 2026</span><span class="h">37 new posts across 10 engineering blogs — 7 worth your time.</span><span class="n">7 stories &rarr;</span></a></li>
   <li><a class="edition" href="2026-12-05.html"><span class="d">05 December 2026</span><span class="h">17 new posts across 9 engineering blogs — 7 worth your time.</span><span class="n">7 stories &rarr;</span></a></li>
   <li><a class="edition" href="2026-11-28.html"><span class="d">28 November 2026</span><span class="h">4 new posts across 3 engineering blogs — 3 worth your time.</span><span class="n">3 stories &rarr;</span></a></li>
